@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Custody | CELEB INC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden">
+
+    <div class="blob-bg"></div>
+
+    <header class="fixed w-full z-50 bg-[#0a0f1a]/60 backdrop-blur-xl border-b border-white/5">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-500 cursor-pointer" onclick="window.location.href='index.html'">
+                CELEB<span class="text-white">INC</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="wealth.html" class="nav-link">Wealth</a>
+                <a href="private.html" class="nav-link">Private Equity</a>
+            </div>
+            <button onclick="showAlert('Connecting to Blockchain Node...')" class="bg-blue-600 px-7 py-2.5 rounded-full text-sm font-bold transition-all hover:bg-blue-500 shadow-lg shadow-blue-500/20">
+                Access Wallet
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-40 pb-20 container mx-auto px-6">
+        <div class="text-center mb-24">
+            <div class="reveal w-24 h-24 bg-blue-500/10 border border-blue-500/30 rounded-full flex items-center justify-center mx-auto mb-8 relative">
+                <span class="text-4xl animate-pulse">₿</span>
+                <div class="absolute inset-0 rounded-full bg-blue-500/20 blur-xl"></div>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 reveal delay-1">Digital <span class="gradient-text">Vaults</span></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-xl reveal delay-2">
+                Institutional-grade cold storage for the modern sovereign individual. Military-grade air-gapped security for your digital legacy.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-32">
+            <div class="reveal delay-3 p-10 rounded-[2.5rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm group hover:border-blue-500/50 transition-all">
+                <div class="text-blue-500 mb-6 text-3xl">🛡️</div>
+                <h3 class="text-xl font-bold mb-4">Insurance Protection</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Every satoshi stored in our vaults is backed by a $500M institutional insurance policy against physical and digital theft.</p>
+            </div>
+            <div class="reveal delay-4 p-10 rounded-[2.5rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm group hover:border-purple-500/50 transition-all">
+                <div class="text-purple-500 mb-6 text-3xl">⚡</div>
+                <h3 class="text-xl font-bold mb-4">Instant Liquidity</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Move assets from deep cold storage to your active banking account in under 60 seconds with our proprietary bridge.</p>
+            </div>
+            <div class="reveal delay-5 p-10 rounded-[2.5rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm group hover:border-cyan-500/50 transition-all">
+                <div class="text-cyan-500 mb-6 text-3xl">🔗</div>
+                <h3 class="text-xl font-bold mb-4">DeFi Integration</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Earn institutional yield on your idle assets through audited, private liquidity pools without leaving our ecosystem.</p>
+            </div>
+        </div>
+
+        <section class="reveal delay-6 bg-[#0a0f1a] border border-white/10 rounded-[3rem] p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Multi-Sig <br>Authorization</h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    Our "Guardian" protocol requires 3 out of 5 hardware keys to authorize a withdrawal. These keys are stored in high-security bunkers across three continents, including our primary site in the Swiss Alps.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-sm font-medium"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> Zero-Knowledge Proof Verification</li>
+                    <li class="flex items-center gap-3 text-sm font-medium"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> MPC (Multi-Party Computation)</li>
+                    <li class="flex items-center gap-3 text-sm font-medium"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> Biometric Hardware Signing</li>
+                </ul>
+            </div>
+            <div class="flex-1 w-full bg-[#161d2f] rounded-3xl aspect-square border border-white/5 relative overflow-hidden flex items-center justify-center">
+                <div class="absolute inset-0 bg-blue-600/5 animate-pulse"></div>
+                <div class="relative z-10 text-center">
+                    <div class="text-6xl mb-4">❄️</div>
+                    <div class="text-xs uppercase tracking-[0.4em] text-blue-400 font-bold">Cold Storage Active</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-md rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="h-10 w-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Protocol Alert</h3>
+                <p id="modalMessage" class="text-gray-400 mb-8"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-all">Acknowledge</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

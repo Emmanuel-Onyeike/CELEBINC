@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Equity | CELEB INC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden">
+
+    <div class="blob-bg"></div>
+
+    <header class="fixed w-full z-50 bg-[#0a0f1a]/60 backdrop-blur-xl border-b border-white/5">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-500 cursor-pointer" onclick="window.location.href='index.html'">
+                CELEB<span class="text-white">INC</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="wealth.html" class="nav-link">Wealth</a>
+                <a href="crypto.html" class="nav-link">Crypto</a>
+            </div>
+            <button onclick="showAlert('Tier 3 Verification Required')" class="border border-blue-500/50 text-blue-400 px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-blue-500 hover:text-white transition-all">
+                Investor Portal
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-40 pb-20 container mx-auto px-6">
+        <section class="max-w-4xl mb-24">
+            <h1 class="text-6xl md:text-8xl font-black mb-8 reveal">Private <br><span class="gradient-text">Equity.</span></h1>
+            <div class="bg-gradient-to-r from-blue-600/20 to-transparent p-1 border-l-4 border-blue-600 mb-8 reveal delay-1">
+                <p class="p-6 text-xl md:text-2xl text-gray-300">
+                    Direct access to unicorn-stage startups, distressed debt, and sovereign-backed infrastructure projects.
+                </p>
+            </div>
+            <p class="text-gray-500 max-w-2xl reveal delay-2">
+                We move beyond the public markets. Our network provides CELEB INC members with entry into highly-vetted, non-public investment rounds typically reserved for institutional funds.
+            </p>
+        </section>
+
+        <section class="mb-32">
+            <div class="flex justify-between items-end mb-12 reveal delay-3">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Active Deal Flow</h2>
+                    <p class="text-gray-500">Live opportunities available for capital allocation.</p>
+                </div>
+                <div class="text-blue-500 font-mono text-sm animate-pulse">● LIVE UPDATES</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="reveal delay-4 p-8 rounded-[2.5rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm group hover:border-blue-500/30 transition-all">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="px-3 py-1 bg-green-500/10 text-green-400 text-[10px] font-bold rounded-full uppercase">Series C</span>
+                        <span class="text-gray-500 text-xs">Closing in 4d</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Project: Hyperion</h3>
+                    <p class="text-gray-400 text-sm mb-6">Sustainable aerospace propulsion systems based in Germany. 22% Projected IRR.</p>
+                    <div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden mb-4">
+                        <div class="bg-blue-600 h-full w-[85%]"></div>
+                    </div>
+                    <div class="flex justify-between text-[10px] font-bold text-gray-500 uppercase">
+                        <span>Funded: $42.5M</span>
+                        <span>Target: $50M</span>
+                    </div>
+                </div>
+
+                <div class="reveal delay-5 p-8 rounded-[2.5rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm group hover:border-purple-500/30 transition-all">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="px-3 py-1 bg-purple-500/10 text-purple-400 text-[10px] font-bold rounded-full uppercase">Pre-IPO</span>
+                        <span class="text-gray-500 text-xs">Strategic Only</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Nebula Data</h3>
+                    <p class="text-gray-400 text-sm mb-6">Decentralized cloud infrastructure for government entities. Exclusive round.</p>
+                    <div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden mb-4">
+                        <div class="bg-purple-600 h-full w-[60%]"></div>
+                    </div>
+                    <div class="flex justify-between text-[10px] font-bold text-gray-500 uppercase">
+                        <span>Funded: $12M</span>
+                        <span>Target: $20M</span>
+                    </div>
+                </div>
+
+                <div class="reveal delay-6 p-8 rounded-[2.5rem] bg-[#0a0f1a] border border-white/5 flex flex-col items-center justify-center text-center opacity-60">
+                    <div class="text-3xl mb-4">🔒</div>
+                    <h3 class="text-lg font-bold mb-2">Restricted Access</h3>
+                    <p class="text-xs text-gray-500">Requires Tier 4 "Sovereign" Status</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal delay-7 text-center py-20 bg-gradient-to-b from-transparent to-blue-600/5 rounded-[3rem] border border-white/5">
+            <h2 class="text-4xl font-bold mb-6">Begin Your Vetting</h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-10 text-lg">Our private equity desk is only available to accredited investors with a minimum of $5M in managed assets.</p>
+            <button onclick="showAlert('Verification Request Sent. A Private Partner will contact you within 12 hours.')" class="px-12 py-5 bg-blue-600 rounded-2xl font-black hover:scale-105 transition-all shadow-xl shadow-blue-900/40">
+                Request Tier 3 Verification
+            </button>
+        </section>
+    </main>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-md rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="h-10 w-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Investor Alert</h3>
+                <p id="modalMessage" class="text-gray-400 mb-8"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-all">Understood</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

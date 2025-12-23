@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELEB INC | Elite Banking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden">
+
+    <div class="blob-bg"></div>
+
+    <header class="fixed w-full z-50 bg-[#0a0f1a]/60 backdrop-blur-xl border-b border-white/5">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <button onclick="toggleMobileMenu()" class="md:hidden text-white focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+
+            <div class="text-2xl font-black tracking-tighter text-blue-500 hover:scale-105 transition-transform cursor-pointer" onclick="window.location.href='index.html'">
+                CELEB<span class="text-white">INC</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="business.html" class="nav-link">Business</a>
+                <a href="invest.html" class="nav-link">Invest</a>
+                <a href="security.html" class="nav-link">Sovereignty</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="login.html" class="bg-blue-600 hover:bg-blue-500 px-7 py-2.5 rounded-full text-sm font-bold transition-all transform hover:-translate-y-0.5 shadow-lg shadow-blue-500/20">
+                    Login
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="mobileDrawer" class="fixed inset-0 z-[60] pointer-events-none">
+        <div id="drawerBackdrop" class="absolute inset-0 bg-black/60 opacity-0 transition-opacity duration-300 pointer-events-none" onclick="toggleMobileMenu()"></div>
+        <div id="drawerContent" class="absolute top-0 left-0 h-full w-80 bg-[#0a0f1a] border-r border-white/10 transform -translate-x-full transition-transform duration-300 pointer-events-auto p-8">
+            <div class="flex justify-between items-center mb-12">
+                <div class="text-xl font-bold">Menu</div>
+                <button onclick="toggleMobileMenu()" class="text-gray-400">✕</button>
+            </div>
+            <div class="flex flex-col space-y-6">
+                <a href="business.html" class="text-2xl font-bold hover:text-blue-500 transition">Business</a>
+                <a href="invest.html" class="text-2xl font-bold hover:text-blue-500 transition">Investment</a>
+                <a href="security.html" class="text-2xl font-bold hover:text-blue-500 transition">Sovereignty</a>
+                <hr class="border-white/10 my-4">
+                <a href="login.html" class="w-full py-4 bg-white text-black text-center font-bold rounded-xl">Secure Login</a>
+            </div>
+        </div>
+    </div>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-6 overflow-hidden">
+        <div class="container mx-auto flex flex-col items-center text-center">
+            <div class="reveal inline-flex items-center gap-2 px-4 py-2 mb-8 text-xs font-bold tracking-[0.2em] text-blue-400 uppercase bg-blue-500/5 border border-blue-500/20 rounded-full backdrop-blur-md">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                The Future of Wealth
+            </div>
+            <h1 class="reveal delay-1 text-5xl md:text-8xl font-black mb-8 leading-[1.1] tracking-tight">
+                Banking for the <br> <span class="gradient-text">Next Generation.</span>
+            </h1>
+            <p class="reveal delay-2 max-w-2xl text-gray-400 text-lg md:text-xl mb-12 leading-relaxed font-light">
+                Experience a new standard of financial excellence. Secure, intuitive, and exclusively designed for the modern elite.
+            </p>
+            <div class="reveal delay-3 flex flex-col sm:flex-row gap-5">
+                <a href="signup.html" class="group px-10 py-5 bg-white text-black text-center font-bold rounded-2xl transition-all hover:bg-blue-50 hover:scale-105">
+                    Open an Account <span class="inline-block transition-transform group-hover:translate-x-1 ml-2">→</span>
+                </a>
+                <a href="login.html" class="px-10 py-5 bg-[#161d2f]/40 backdrop-blur-md border border-white/10 text-center font-bold rounded-2xl hover:bg-white/5 transition-all">
+                    Dashboard
+                </a>
+            </div>
+        </div>
+        <div class="absolute top-1/4 -left-20 w-96 h-96 bg-blue-600/10 blur-[120px] rounded-full -z-10 animate-pulse"></div>
+        <div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-purple-600/10 blur-[120px] rounded-full -z-10 animate-pulse"></div>
+    </section>
+
+    <section class="py-12 border-y border-white/5 bg-[#0a0f1a]/30">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div><h4 class="text-3xl font-bold">$40B+</h4><p class="text-gray-500 text-xs uppercase tracking-widest mt-1">Assets Managed</p></div>
+                <div><h4 class="text-3xl font-bold">150K+</h4><p class="text-gray-500 text-xs uppercase tracking-widest mt-1">Elite Members</p></div>
+                <div><h4 class="text-3xl font-bold">99.9%</h4><p class="text-gray-500 text-xs uppercase tracking-widest mt-1">Uptime</p></div>
+                <div><h4 class="text-3xl font-bold">24/7</h4><p class="text-gray-500 text-xs uppercase tracking-widest mt-1">Private Support</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 container mx-auto">
+        <div class="mb-16 text-center md:text-left">
+            <h2 class="text-4xl font-bold mb-4">Tailored for Excellence</h2>
+            <p class="text-gray-400 max-w-md">Our services are designed to manage wealth with surgical precision and absolute privacy.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <a href="security.html" class="group p-8 rounded-3xl bg-[#161d2f]/40 border border-white/5 hover:border-blue-500/50 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <svg class="w-6 h-6 text-blue-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Quantum Security</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Military-grade encryption protecting every transaction and communication.</p>
+            </a>
+            <a href="business.html" class="group p-8 rounded-3xl bg-[#161d2f]/40 border border-white/5 hover:border-purple-500/50 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-600 transition-colors">
+                    <svg class="w-6 h-6 text-purple-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Instant Transfers</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Global payments that settle in seconds, not days. No borders, no limits.</p>
+            </a>
+            <a href="invest.html" class="group p-8 rounded-3xl bg-[#161d2f]/40 border border-white/5 hover:border-cyan-500/50 transition-all duration-500 hover:-translate-y-2">
+                <div class="w-12 h-12 bg-cyan-500/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-cyan-600 transition-colors">
+                    <svg class="w-6 h-6 text-cyan-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2m0 0h5a2 2 0 012 2v1a2 2 0 01-2 2H9m12-11V9a2 2 0 00-2-2h-1M9 5a2 2 0 002 2h2a2 2 0 002-2"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">AI Portfolio</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Automated wealth growth powered by institutional-grade algorithms.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="py-24 container mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center gap-16">
+            <div class="flex-1 text-center lg:text-left">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">The Obsidian Card</h2>
+                <p class="text-gray-400 mb-8 text-lg">Crafted from aerospace-grade titanium. The only card that offers 0% foreign fees and unlimited airport lounge access globally.</p>
+                <a href="signup.html" class="inline-block px-8 py-3 bg-blue-600 rounded-xl font-bold hover:bg-blue-500 transition shadow-lg shadow-blue-900/40">Apply for Membership</a>
+            </div>
+            <div class="flex-1 w-full max-w-md relative group">
+                <div class="absolute inset-0 bg-blue-500/20 blur-[80px] rounded-full group-hover:bg-blue-500/30"></div>
+                <div class="relative w-full aspect-[1.58/1] bg-gradient-to-br from-[#1c253a] to-[#05080f] rounded-2xl border border-white/20 p-8 shadow-2xl transform rotate-3 transition-all duration-500 group-hover:rotate-0 group-hover:scale-105">
+                    <div class="flex justify-between items-start mb-12">
+                        <div class="text-xl italic font-bold tracking-widest text-gray-400">CELEB INC</div>
+                        <div class="w-12 h-10 bg-yellow-500/20 rounded-md border border-yellow-500/50"></div>
+                    </div>
+                    <div class="text-2xl tracking-[0.2em] mb-8 font-mono">**** **** **** 8888</div>
+                    <div class="flex justify-between items-end uppercase text-[10px] tracking-widest text-gray-500">
+                        <div><p>Card Holder</p><p class="text-white text-sm mt-1 uppercase">Elite Member</p></div>
+                        <div><p>Expiry</p><p class="text-white text-sm mt-1">12/30</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-4 bg-blue-600/5 border-b border-white/5 overflow-hidden">
+        <div class="flex whitespace-nowrap animate-marquee">
+            <div class="flex space-x-12 items-center px-4">
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">BTC/USD</span> <span class="text-green-400">$94,231.50 ↑</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">GOLD</span> <span class="text-green-400">$2,654.20 ↑</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">AAPL</span> <span class="text-red-400">$234.12 ↓</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">ETH/USD</span> <span class="text-green-400">$3,421.10 ↑</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">TSLA</span> <span class="text-green-400">$312.45 ↑</span></span>
+            </div>
+            <div class="flex space-x-12 items-center px-4">
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">BTC/USD</span> <span class="text-green-400">$94,231.50 ↑</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">GOLD</span> <span class="text-green-400">$2,654.20 ↑</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">AAPL</span> <span class="text-red-400">$234.12 ↓</span></span>
+                <span class="flex items-center gap-2 text-xs font-mono"><span class="text-gray-500">ETH/USD</span> <span class="text-green-400">$3,421.10 ↑</span></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Master Your Capital</h2>
+            <p class="text-gray-400">Tools designed for those who command the markets.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+            <div class="md:col-span-2 md:row-span-2 bg-[#161d2f]/40 border border-white/10 rounded-[2rem] p-10 relative overflow-hidden group">
+                <div class="relative z-10">
+                    <h3 class="text-3xl font-bold mb-4">Institutional <br> Analytics</h3>
+                    <p class="text-gray-400 max-w-xs">Access the same data feeds used by the world's largest hedge funds.</p>
+                </div>
+                <div class="absolute bottom-0 right-0 w-2/3 opacity-20 group-hover:opacity-40 transition-opacity">
+                    <svg viewBox="0 0 400 200" class="w-full h-full"><path d="M0 200 L50 150 L100 170 L150 100 L200 120 L250 40 L300 80 L400 0" fill="none" stroke="#2563eb" stroke-width="4"/></svg>
+                </div>
+            </div>
+
+            <a href="security.html" class="bg-gradient-to-br from-blue-600 to-indigo-800 rounded-[2rem] p-8 flex flex-col justify-between group hover:rotate-1 transition-transform">
+                <h3 class="text-xl font-bold">Smart <br> Vault</h3>
+                <div class="text-4xl">🔒</div>
+            </a>
+
+            <div class="bg-[#161d2f]/40 border border-white/10 rounded-[2rem] p-8 flex flex-col justify-between group hover:-rotate-1 transition-transform cursor-pointer" onclick="showAlert('Private Concierge is available to Diamond-tier members only.')">
+                <h3 class="text-xl font-bold">Global <br> Concierge</h3>
+                <p class="text-gray-400 text-xs">Available 24/7/365</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#0a0f1a]/50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16">The Elite Circle</h2>
+            <div class="max-w-4xl mx-auto relative p-12 rounded-[3rem] bg-[#161d2f]/40 border border-white/5 backdrop-blur-sm">
+                <div class="text-6xl text-blue-500/20 absolute top-8 left-10 font-serif">“</div>
+                <p class="text-xl md:text-2xl text-gray-300 italic mb-8 relative z-10 leading-relaxed">
+                    "CELEB INC isn't just a bank; it's a financial concierge. The speed of their global transfers and the precision of their AI portfolio management have completely changed how I manage my family's legacy."
+                </p>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-full bg-gradient-to-tr from-gray-700 to-gray-900 mb-4 border-2 border-blue-500/30 overflow-hidden">
+                        <div class="w-full h-full bg-blue-600/20 flex items-center justify-center font-bold">JD</div>
+                    </div>
+                    <h5 class="text-lg font-bold uppercase tracking-widest">Julian de-Santis</h5>
+                    <p class="text-blue-500 text-xs font-semibold">CEO, Global Tech Holdings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#05080f] border-t border-white/5 pt-20 pb-10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <div class="text-2xl font-black text-blue-500 mb-6 tracking-tighter">CELEB<span class="text-white">INC</span></div>
+                <p class="text-gray-500 text-sm leading-relaxed">Defining the future of digital private banking for the global elite. Secure. Private. Boundless.</p>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-sm uppercase tracking-widest text-gray-300">Solutions</h5>
+                <ul class="text-gray-500 space-y-4 text-sm">
+                    <li><a href="wealth.html" class="hover:text-blue-400 transition-colors">Wealth Management</a></li>
+                    <li><a href="private.html" class="hover:text-blue-400 transition-colors">Private Equity</a></li>
+                    <li><a href="crypto.html" class="hover:text-blue-400 transition-colors">Crypto Custody</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-sm uppercase tracking-widest text-gray-300">Company</h5>
+                <ul class="text-gray-500 space-y-4 text-sm">
+                    <li><a href="about.html" class="hover:text-blue-400 transition-colors">About Us</a></li>
+                    <li><a href="security.html" class="hover:text-blue-400 transition-colors">Security</a></li>
+                    <li><a href="press.html" class="hover:text-blue-400 transition-colors">Press</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 text-sm uppercase tracking-widest text-gray-300">Newsletter</h5>
+                <div class="flex gap-2 p-1 bg-white/5 border border-white/10 rounded-xl focus-within:border-blue-500/50 transition-all">
+                    <input type="email" placeholder="Email Address" class="bg-transparent px-4 py-2 text-sm w-full focus:outline-none text-white">
+                    <button onclick="showAlert('Verification link sent to your encrypted mailbox.')" class="bg-blue-600 hover:bg-blue-500 text-white p-2 rounded-lg transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 pt-8 border-t border-white/5">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-gray-600 text-[10px] uppercase tracking-[0.2em]">
+                    &copy; 2025 CELEB INC. Member FDIC. Equal Housing Lender.
+                </div>
+                <div class="group flex items-center gap-2 text-xs font-medium text-gray-500">
+                    <span>Powered by</span>
+                    <span class="text-gray-300 font-bold tracking-tighter group-hover:text-blue-400 transition-colors cursor-default">
+                        TECH <span class="bg-blue-500/10 text-blue-400 px-1.5 py-0.5 rounded border border-blue-500/20">NXXT</span>
+                    </span>
+                </div>
+                <div class="flex gap-6 text-[10px] uppercase tracking-widest text-gray-500">
+                    <a href="#" class="hover:text-white transition">Privacy</a>
+                    <a href="#" class="hover:text-white transition">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-md rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 rotate-12 shadow-lg shadow-blue-900/40">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">CELEB Notification</h3>
+                <p id="modalMessage" class="text-gray-400 mb-8 leading-relaxed"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-all shadow-xl">Acknowledge</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

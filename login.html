@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login | CELEB INC Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden selection:bg-blue-500/30">
+    <div class="blob-bg"></div>
+    <div class="fixed inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+
+    <div class="min-h-screen flex flex-col items-center justify-center p-4 md:p-6 relative z-10">
+        
+        <a href="index.html" class="mb-8 text-gray-500 hover:text-white transition-all flex items-center gap-2 text-[10px] uppercase tracking-[0.3em] font-bold group">
+            <svg class="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            System Home
+        </a>
+
+        <div class="w-full max-w-md">
+            <div class="bg-[#0a0f1a]/80 backdrop-blur-3xl border border-white/10 rounded-[2.5rem] md:rounded-[3.5rem] p-8 md:p-12 shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative overflow-hidden">
+                
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-blue-500/50 to-transparent"></div>
+
+                <div class="text-center mb-10">
+                    <div class="text-3xl font-black text-blue-500 mb-2 tracking-tighter">CELEB<span class="text-white">INC</span></div>
+                    <div class="h-px w-12 bg-blue-500/30 mx-auto mb-4"></div>
+                    <p class="text-gray-400 text-xs uppercase tracking-widest font-medium">Vault Authentication</p>
+                </div>
+
+                <form class="space-y-7" action="dashboard.html">
+                    <div class="space-y-2">
+                        <label class="block text-[10px] uppercase tracking-[0.2em] text-blue-400/80 font-bold ml-4">Access ID</label>
+                        <input type="text" 
+                               inputmode="numeric" 
+                               required
+                               placeholder="ELITE-0000" 
+                               class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-5 focus:outline-none focus:border-blue-500/50 focus:bg-white/10 transition-all text-white placeholder:text-gray-800 text-lg">
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="block text-[10px] uppercase tracking-[0.2em] text-blue-400/80 font-bold ml-4">Security Key</label>
+                        <input type="password" 
+                               required
+                               placeholder="••••••••" 
+                               class="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-5 focus:outline-none focus:border-blue-500/50 focus:bg-white/10 transition-all text-white placeholder:text-gray-800 text-lg">
+                    </div>
+
+                    <div class="flex justify-between items-center px-2">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="h-4 w-4 rounded border-white/10 bg-white/5 text-blue-600 focus:ring-0">
+                            <span class="text-[10px] uppercase tracking-widest text-gray-500 group-hover:text-gray-300 transition">Save ID</span>
+                        </label>
+                     
+                    </div>
+
+                    <button type="submit" 
+                            class="w-full bg-blue-600 hover:bg-blue-500 py-5 rounded-2xl font-black text-xs uppercase tracking-[0.2em] transition-all shadow-lg shadow-blue-500/20 active:scale-[0.97] transform">
+                        Decrypt & Enter
+                    </button>
+                </form>
+
+                <div class="mt-10 text-center">
+                    <p class="text-gray-600 text-[10px] uppercase tracking-widest font-bold">
+                        Unauthorized? <a href="signup.html" class="text-white hover:text-blue-500 transition border-b border-white/10 pb-0.5 ml-1">Apply for Access</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-8 flex justify-center items-center gap-4 text-[9px] uppercase tracking-[0.3em] text-gray-600 font-bold">
+                <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></span> Nodes Online</span>
+                <span class="w-1 h-1 bg-gray-800 rounded-full"></span>
+                <span>v2.0.4 Secure</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/95 backdrop-blur-xl z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-sm rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-blue-600/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Security Message</h3>
+                <p id="modalMessage" class="text-gray-500 text-sm mb-8 leading-relaxed"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-xl font-bold text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

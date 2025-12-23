@@ -1,0 +1,122 @@
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #64748b;
+    transition: all 0.2s;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-style: italic;
+    letter-spacing: 0.05em;
+}
+
+.nav-item i {
+    width: 20px;
+    font-size: 1.1rem;
+}
+
+.nav-item:hover {
+    background: rgba(255, 255, 255, 0.03);
+    color: white;
+}
+
+.nav-item.active {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #3b82f6, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#alertBox {
+    /* Ensure the modal is wide enough for the terminal text */
+    max-width: 450px;
+}
+
+#terminal p {
+    border-left: 2px solid #3b82f6;
+    padding-left: 10px;
+}
+
+
+/* Hide scrollbar but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Subtle animation for the new notification */
+@keyframes pulseOnce {
+    0% { background-color: rgba(59, 130, 246, 0.2); transform: scale(1.02); }
+    100% { background-color: transparent; transform: scale(1); }
+}
+.animate-pulse-once {
+    animation: pulseOnce 2s ease-out forwards;
+    padding: 5px;
+    border-radius: 15px;
+}
+/* 1. Prevent the Sidebar and Header from moving on resize */
+#sidebar {
+    height: 100vh;
+    position: fixed;
+    flex-shrink: 0; /* Prevents sidebar from squishing */
+}
+
+/* 2. Fix the Live Activity container so it NEVER grows */
+#activityFeed {
+    height: 300px !important; /* Forces fixed height */
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+/* 3. Global Hidden Scrollbars (Maintains Obsidian Aesthetic) */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+}
+
+/* 4. Ensure the centered alert modal stays centered regardless of page height */
+#alertModal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+}
+
+#alertBox {
+    width: 90%;
+    max-width: 400px;
+    max-height: 80vh; /* Prevents modal from going off-screen */
+    overflow: hidden;
+}
+
+/* Ensure the ledger header stays pinned while scrolling transactions */
+thead.sticky {
+    backdrop-filter: blur(10px);
+    background: rgba(10, 15, 26, 0.9);
+}
+
+/* Scrollbar hiding but functional */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

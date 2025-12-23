@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Press & Newsroom | CELEB INC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden">
+
+    <div class="blob-bg"></div>
+
+    <header class="fixed w-full z-50 bg-[#0a0f1a]/60 backdrop-blur-xl border-b border-white/5">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-500 cursor-pointer" onclick="window.location.href='index.html'">
+                CELEB<span class="text-white">INC</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="security.html" class="nav-link">Security</a>
+            </div>
+            <button onclick="showAlert('For media inquiries: media@celebinc.com')" class="bg-white/10 border border-white/20 px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-white/20 transition-all">
+                Media Contact
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-40 pb-20 container mx-auto px-6">
+        <div class="mb-20">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 reveal">News<span class="gradient-text">room.</span></h1>
+            <p class="text-gray-400 text-xl max-w-2xl reveal delay-1">Official announcements, market insights, and the latest innovations from the CELEB INC ecosystem.</p>
+        </div>
+
+        <section class="reveal delay-2 mb-32 group cursor-pointer" onclick="openArticle('Swiss Alps Expansion', 'Our new Tier-4 facility in the Swiss Alps represents the pinnacle of physical and digital security. Deep-earth cooling, kinetic-shielded server racks, and multi-signature physical access protocols ensure your assets remain untouchable. This facility is the first of three planned global sovereign nodes.')">
+            <div class="relative overflow-hidden rounded-[3rem] border border-white/10 bg-[#161d2f]/40 backdrop-blur-md p-8 md:p-16 flex flex-col md:flex-row gap-12 hover:border-blue-500/30 transition-all">
+                <div class="flex-1">
+                    <span class="text-blue-400 text-xs font-bold tracking-[0.3em] uppercase mb-4 block">Featured Release</span>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 group-hover:text-blue-400 transition-colors">CELEB INC Expands Digital Vault Infrastructure to Swiss Alps.</h2>
+                    <p class="text-gray-400 mb-8 leading-relaxed">Today, we announce the completion of our Tier-4 data facility, reinforcing our commitment to absolute sovereignty.</p>
+                    <div class="text-sm font-bold border-b border-blue-500 inline-block pb-1">Read Full Release</div>
+                </div>
+                <div class="flex-1 bg-gradient-to-br from-blue-600/20 to-indigo-900/40 rounded-3xl flex items-center justify-center border border-white/5">
+                    <span class="text-6xl filter grayscale group-hover:grayscale-0 transition-all">🏦</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-32">
+            <div onclick="openArticle('AI Partnership', 'By partnering with Global Tech Holdings, we are introducing neural networks that scan global regulatory shifts in milliseconds. This ensures your portfolio remains compliant across 150+ jurisdictions automatically.')" class="cursor-pointer reveal delay-3 p-8 rounded-[2rem] bg-[#161d2f]/40 border border-white/5 hover:bg-white/5 transition-all">
+                <span class="text-gray-500 text-xs font-bold mb-4 block">DECEMBER 15, 2025</span>
+                <h3 class="text-xl font-bold mb-4">New Partnership with Global Tech Holdings for AI Compliance.</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Integrating next-generation neural networks to automate regulatory reporting.</p>
+                <span class="text-blue-400 text-xs font-black uppercase tracking-widest">Details →</span>
+            </div>
+
+            <div onclick="openArticle('Fiscal Milestone', 'Our record $40B AUM milestone is a testament to the trust our clients place in our cold-storage and private equity solutions. Growth has accelerated by 400% year-over-year.')" class="cursor-pointer reveal delay-4 p-8 rounded-[2rem] bg-[#161d2f]/40 border border-white/5 hover:bg-white/5 transition-all">
+                <span class="text-gray-500 text-xs font-bold mb-4 block">NOVEMBER 28, 2025</span>
+                <h3 class="text-xl font-bold mb-4">CELEB INC Reports Record $40B in Managed Digital Assets.</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Our annual fiscal report highlights the accelerating shift of institutional capital.</p>
+                <span class="text-blue-400 text-xs font-black uppercase tracking-widest">Details →</span>
+            </div>
+        </div>
+
+        <section class="reveal delay-5 text-center py-20 border-t border-white/5">
+            <h2 class="text-4xl font-bold mb-6">Media Kit</h2>
+            <p class="text-gray-400 mb-10">Download official brand assets, executive bios, and high-resolution photography.</p>
+            <div class="flex justify-center gap-6">
+                <button onclick="showAlert('Media Kit download starting...')" class="px-10 py-4 bg-white text-black font-bold rounded-2xl hover:scale-105 transition-all">
+                    Download All Assets (.ZIP)
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-md rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-3xl flex items-center justify-center mx-auto mb-6 text-3xl">ℹ️</div>
+                <h3 class="text-2xl font-bold mb-3">CELEB Press</h3>
+                <p id="modalMessage" class="text-gray-400 mb-8"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-all">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="readingModal" class="fixed inset-0 bg-black/95 z-[110] hidden flex items-center justify-center p-4">
+        <div class="bg-[#0a0f1a] border border-white/10 w-full max-w-2xl max-h-[80vh] overflow-y-auto rounded-[3rem] p-8 md:p-12 shadow-2xl">
+            <div class="flex justify-between items-start mb-8">
+                <div class="text-blue-500 font-bold tracking-widest text-xs uppercase">Full Report</div>
+                <button onclick="closeReadingModal()" class="text-gray-500 hover:text-white transition">✕</button>
+            </div>
+            <h2 id="articleTitle" class="text-3xl md:text-4xl font-black mb-6"></h2>
+            <div id="articleBody" class="text-gray-400 leading-relaxed space-y-4 text-lg"></div>
+            <button onclick="closeReadingModal()" class="mt-10 w-full py-4 border border-white/10 rounded-2xl hover:bg-white/5 transition">Return to Newsroom</button>
+        </div>
+    </div>
+
+    <script>
+        // Custom Logic for the Press Page
+        function openArticle(title, body) {
+            document.getElementById('articleTitle').innerText = title;
+            document.getElementById('articleBody').innerText = body;
+            const modal = document.getElementById('readingModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeReadingModal() {
+            const modal = document.getElementById('readingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

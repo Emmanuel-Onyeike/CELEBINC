@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wealth Management | CELEB INC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-[#05080f] text-white font-sans overflow-x-hidden">
+
+    <div class="blob-bg"></div>
+
+    <header class="fixed w-full z-50 bg-[#0a0f1a]/60 backdrop-blur-xl border-b border-white/5">
+        <nav class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-500 cursor-pointer" onclick="window.location.href='index.html'">
+                CELEB<span class="text-white">INC</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="private.html" class="nav-link">Private Equity</a>
+                <a href="crypto.html" class="nav-link">Crypto</a>
+            </div>
+            <button onclick="showAlert('Wealth Portfolio Access restricted to validated members.')" class="bg-blue-600 px-7 py-2.5 rounded-full text-sm font-bold transition-all hover:bg-blue-500 shadow-lg shadow-blue-500/20">
+                View Portfolio
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-40 pb-20 container mx-auto px-6">
+        <section class="max-w-4xl mb-24">
+            <h1 class="text-6xl md:text-8xl font-black mb-8 reveal">Wealth <br><span class="gradient-text">Management.</span></h1>
+            <p class="text-xl text-gray-400 max-w-2xl leading-relaxed reveal delay-1">
+                Beyond traditional asset allocation. We leverage quantitative AI and exclusive global networks to preserve and grow your capital across generations.
+            </p>
+        </section>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-24">
+            <div class="p-12 rounded-[3rem] bg-[#161d2f]/40 border border-white/10 backdrop-blur-md reveal delay-2 group hover:bg-blue-600/5 transition-all">
+                <div class="w-14 h-14 bg-blue-500/10 rounded-2xl flex items-center justify-center mb-6 text-blue-400 text-2xl group-hover:scale-110 transition-transform">📉</div>
+                <h3 class="text-3xl font-bold mb-4">Tax Optimization</h3>
+                <p class="text-gray-400 leading-relaxed">
+                    Advanced jurisdictional structures and fiscal planning to ensure your global capital stays protected from unnecessary erosion.
+                </p>
+            </div>
+            <div class="p-12 rounded-[3rem] bg-[#161d2f]/40 border border-white/10 backdrop-blur-md reveal delay-3 group hover:bg-purple-600/5 transition-all">
+                <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center mb-6 text-purple-400 text-2xl group-hover:scale-110 transition-transform">⚖️</div>
+                <h3 class="text-3xl font-bold mb-4">Estate Planning</h3>
+                <p class="text-gray-400 leading-relaxed">
+                    Iron-clad trust frameworks and legal architecture designed to transition your legacy to the next generation with zero friction.
+                </p>
+            </div>
+        </div>
+
+        <section class="reveal delay-4 bg-[#0a0f1a] border border-white/5 rounded-[4rem] p-8 md:p-16 mb-24">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="flex-1">
+                    <h2 class="text-4xl font-bold mb-6">Predictive <br>Portfolio Theory</h2>
+                    <p class="text-gray-400 mb-8">Our proprietary AI, <strong>Vantage-1</strong>, analyzes millions of global data points in real-time to adjust your risk profile before market shifts occur.</p>
+                    <ul class="space-y-4 text-sm text-gray-300">
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Real-time Global Asset Rebalancing</li>
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Multi-currency Hedging Strategies</li>
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Alternative Alpha Discovery</li>
+                    </ul>
+                </div>
+                <div class="flex-1 w-full bg-[#05080f] rounded-[3rem] p-10 border border-white/10">
+                    <div class="text-center">
+                         <div class="text-blue-500 text-xs font-mono mb-4 tracking-[0.3em]">AI-DRIVEN GROWTH</div>
+                         <div class="text-5xl font-black mb-2">+14.2%</div>
+                         <div class="text-gray-500 text-xs uppercase">Annualized Net Alpha</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center py-20">
+            <button onclick="showAlert('Our Senior Advisors are currently at capacity. Would you like to be added to the waitlist?')" class="px-12 py-5 bg-white text-black font-black rounded-2xl hover:scale-105 transition-all">
+                Request Advisory Session
+            </button>
+            <p class="mt-6 text-gray-500 text-sm italic">Exclusively for accounts exceeding $10M AUM.</p>
+        </div>
+    </main>
+
+    <div id="modalOverlay" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden flex items-center justify-center p-6">
+        <div class="bg-[#0d121f] border border-white/10 w-full max-w-md rounded-[2.5rem] p-10 shadow-2xl transform transition-all scale-90 opacity-0 duration-300" id="modalBox">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-blue-600/20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="h-10 w-10 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3 text-white">Advisory Alert</h3>
+                <p id="modalMessage" class="text-gray-400 mb-8"></p>
+                <button onclick="closeModal()" class="w-full py-4 bg-white text-black rounded-2xl font-bold hover:bg-gray-200 transition-all">Understood</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
